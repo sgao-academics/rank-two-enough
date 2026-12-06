@@ -1,0 +1,32 @@
+[
+ {
+  "variant": "B_heavy",
+  "episodes": 24,
+  "seconds": 13.1,
+  "phi_ref": 0.2735655194527399,
+  "arm0_max_dev": 3.980704654793499e-13,
+  "phi_travel_median": 0.022279374910116778,
+  "y_spread_median": 0.06574906027351357,
+  "y_spread_p10": 0.03608947175263412,
+  "y_spread_p90": 0.10584785686378846,
+  "degenerate_rate": 0.0,
+  "plan_rho": 0.7705555555555554,
+  "plan_identical": 0.2,
+  "plan_argmax": 0.6888888888888889
+ },
+ {
+  "variant": "B_light",
+  "episodes": 24,
+  "seconds": 11.6,
+  "phi_ref": 0.40349363689027523,
+  "arm0_max_dev": 9.802833544902967e-10,
+  "phi_travel_median": 0.047333352693558456,
+  "y_spread_median": 0.09886759835671968,
+  "y_spread_p10": 0.0518629075484458,
+  "y_spread_p90": 0.1794093527694391,
+  "degenerate_rate": 0.0,
+  "plan_rho": 0.757222222222222,
+  "plan_identical": 0.17222222222222222,
+  "plan_argmax": 0.6333333333333333
+ }
+]

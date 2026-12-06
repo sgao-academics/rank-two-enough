@@ -28,12 +28,9 @@ Dependency: scipy (installed; see PINNED INTERPRETER below). Rank statistics
 delegate to scipy.stats -- see the note above spearman_per_step for why the
 hand-rolled version had to go.
 
-PINNED INTERPRETER (2026-11-21, verified by probe):
-    D:/Miniconda3/envs/torch-cuda128/python.exe
-    python 3.12.13 | numpy 2.4.3 | scipy 1.17.1 | pandas 2.3.3
-    torch 2.11.0+cu128 (CUDA available on RTX 5060 Laptop) | pymupdf 1.27.2.3
-Do NOT run this module with D:/python.exe: that is a bare CPython 3.13.5 whose
-prefix is D:/ and whose site-packages has no scipy.
+PINNED VERSIONS (2026-11-21): python 3.12.13, numpy 2.4.3, scipy 1.17.1,
+pandas 2.3.3, torch 2.11.0+cu128, pymupdf 1.27.2.3. scipy is the only hard
+dependency of this module; any interpreter that provides it will do.
 """
 
 from __future__ import annotations
@@ -48,8 +45,8 @@ try:
     from scipy.stats import kendalltau, rankdata
 except ModuleNotFoundError as exc:  # pragma: no cover - environment guard
     raise ModuleNotFoundError(
-        "metrics.py requires scipy. Install the pinned dependencies with:\n"
-        "  python -m pip install -r requirements.txt"
+        "metrics.py requires scipy. Install it in the environment that runs "
+        "this code (pip install scipy); nothing here runs without it."
     ) from exc
 
 SPEC_VERSION = "1.3"
