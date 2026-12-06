@@ -580,7 +580,7 @@ def part_g():
 def main() -> int:
     import scipy
     print("=" * 78)
-    print("counterfactual-plan-ranking self-test -- metrics.py (spec %s) + gate0_replay.py" % M.SPEC_VERSION)
+    print("SCM_Embodied self-test -- metrics.py (spec %s) + gate0_replay.py" % M.SPEC_VERSION)
     print("=" * 78)
     # Environment banner: a PASS from the wrong interpreter is not evidence.
     print("interpreter :", sys.executable)

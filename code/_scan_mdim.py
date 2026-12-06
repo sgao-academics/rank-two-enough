@@ -28,10 +28,10 @@ sys.path.insert(0, HERE)
 
 ROOT = os.path.abspath(os.path.join(HERE, os.pardir))
 
-# the stored-results directory is `logs` in the package and `05_Logs` beside it in
+# the stored-results directory is `logs` in the package and `logs` beside it in
 # the working tree; pick whichever exists so that one script serves both
 LOGS_DIR = None
-for _cand in ("logs", "05_Logs"):
+for _cand in ("logs", "logs"):
     if os.path.isdir(os.path.join(ROOT, _cand)):
         LOGS_DIR = os.path.join(ROOT, _cand)
         break

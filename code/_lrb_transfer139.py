@@ -86,7 +86,7 @@ if lr in out and qu in out:
     print("\nquadratic minus rank-two:   C %+.4f   O %+.4f   change %+.4f"
           % (gapC, gapO, gapO - gapC))
 
-dst = os.path.join(os.path.dirname(CODE), "05_Logs", "lrb_transfer139.json")
+dst = os.path.join(os.path.dirname(CODE), "logs", "lrb_transfer139.json")
 with io.open(dst, "w", encoding="utf-8") as fh:
     json.dump({"cells": 180, "train_convention": "C", "models": out}, fh, indent=1)
 print("\nwrote", dst)

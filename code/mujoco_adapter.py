@@ -42,7 +42,7 @@ try:
 except ModuleNotFoundError as exc:  # pragma: no cover - environment guard
     raise ModuleNotFoundError(
         "mujoco_adapter.py requires mujoco. Install with:\n"
-        "  python -m pip install -r requirements.txt"
+        "  pip install mujoco==3.17.0"
     ) from exc
 
 from gate0_replay import SimAdapter
