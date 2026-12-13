@@ -49,7 +49,7 @@ python code/_gap_table.py              # arm separation per configuration
 Two worked examples, both of which print a number that appears in the paper:
 
 ```bash
-# Table 4, first row: the rank curve at plan length one
+# Fig. S3b, first rung: the rank curve at plan length one
 python code/_lrb_final.py --configs pl1 --ranks 1 2 3 --out lrb_pl1_rebuilt.json
 
 # Section 4.5: permute each plan's steps, hold its multiset fixed
@@ -65,7 +65,7 @@ These were run from a clean copy of this tree, against the shipped datasets:
 
 | command | result | paper |
 |:--|:--|:--|
-| `_lrb_final.py --configs pl1 --ranks 1 2 3` | 0.772201 / 0.941295 / 0.941573 | Table 4, row m=1; byte-identical to `logs/lrb_pl1.json` |
+| `_lrb_final.py --configs pl1 --ranks 1 2 3` | 0.772201 / 0.941295 / 0.941573 | Fig. S3b, first rung (m=1); byte-identical to `logs/lrb_pl1.json` |
 | `_replay_check.py` | worst abs. deviation 1.5e-12 (obs), 2.2e-16 (phi) | Section 3: the simulator reproduces stored trajectories |
 | `_gap_table.py` | 0.0307 / 0.0476 / 0.0763 / 0.0946 at m=1..4 | Section 4.4: arm separation along the plan-length ladder |
 | `_order_counterfactual.py --config pl2 --smoke` | 120 control steps, 0 joint-limit clips | Section 4.5 test path |
@@ -103,7 +103,7 @@ is 60 cells.
 
 The ladder holds `H = 2m` so that the tail share is constant and the only axis that
 moves is how many steps a decision is cut into. `H4` and `H8` move the tail share at
-fixed plan length; the tail law of Table 2 is a seven-point sweep of the same kind
+fixed plan length; the tail law of Table 1 is a seven-point sweep of the same kind
 (`tail_scan/`, `H = 4..10` at `m = 3`).
 
 ## The frozen measurement contract
@@ -153,7 +153,7 @@ used by any analysis script):
 
 ## Reproducing the two sweeps added after submission
 
-**The spread column of Table 2.** Each horizon was generated three times from
+**The `sd(gain)` column of Table 1.** Each horizon was generated three times from
 independent dataset draws. Draw 0 is the shipped `ds_H*_m3.json.gz`; draws 1 and 2
 are shipped alongside it, and this command refits all seven horizons on draws 1 and
 2 and prints the per-draw slope:
@@ -164,7 +164,7 @@ python code/_scan_tail_seeds.py
 
 It reads the cached draw-0 payloads, so it costs the fitting time only.
 
-**The actuation-noise sweep of Fig. 8.** The noisy datasets are not shipped: they are
+**The actuation-noise sweep of Fig. S4.** The noisy datasets are not shipped: they are
 600 MB of JSON that a 156-line generator rebuilds. With MuJoCo installed:
 
 ```bash
@@ -185,8 +185,8 @@ regenerating anything.
 
 * **The manuscript.** No `.tex`, no `.pdf`.
 * **Figures and figure scripts.** Every figure in the paper is a redraw of numbers
-  that are stored in `logs/`; the plotting code is not distributed because it
-  depends on a journal style package. The numbers themselves are all here.
+  that are stored in `logs/`; the plotting code is not distributed because it is
+  tied to the manuscript's own typesetting. The numbers themselves are all here.
 * **Internal notes.** The planning notes, the review reports and the Chinese
   working documents are not part of the scientific record and are not published.
 
