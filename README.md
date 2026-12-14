@@ -1,12 +1,12 @@
-# Replication package — *Structural Quantities of Counterfactual Planning Benchmarks*
+# Replication package — *Auditing Planning Benchmarks Before Training*
 
-*(The repository keeps its original name, `rank-two-enough`, so existing links and
-clones keep working; the paper it accompanies is titled as above.)*
+*(The repository keeps the name it was created under, `rank-two-enough`, so existing
+links and clones keep working; the paper it accompanies carries the title above.)*
 
 Code, datasets and stored results for
 
-> **Structural Quantities of Counterfactual Planning Benchmarks: Tail Share,
-> Interaction Rank and the Zero-Parameter Floor**
+> **Auditing Planning Benchmarks Before Training: Tail Share, Interaction Rank and
+> the Zero-Parameter Floor**
 > Shuaidong Gao, Chongqing Institute of Foreign Studies
 > ORCID 0009-0004-5641-3581
 
@@ -151,7 +151,7 @@ used by any analysis script):
 | the order counterfactual, 1440 decision points | about 2 min at m=3 (6 orderings), about 10 min at m=4 (24 orderings) |
 | replay determinism check | under 1 min |
 
-## Reproducing the two sweeps added after submission
+## Reproducing the two sweeps added since the first draft
 
 **The `sd(gain)` column of Table 1.** Each horizon was generated three times from
 independent dataset draws. Draw 0 is the shipped `ds_H*_m3.json.gz`; draws 1 and 2

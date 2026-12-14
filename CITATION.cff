@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Replication package for: Structural Quantities of Counterfactual Planning Benchmarks: Tail Share, Interaction Rank and the Zero-Parameter Floor"
+title: "Replication package for: Auditing Planning Benchmarks Before Training: Tail Share, Interaction Rank and the Zero-Parameter Floor"
 message: "If you use this package, please cite the paper."
 type: software
 authors:
